@@ -1,0 +1,684 @@
+{
+  "_comment": "달라진 그림 찾기 문제. box = 정답 영역 [x0,y0,x1,y1] (그림 가로/세로 비율, 1536x1024 기준, 두 그림 픽셀 비교로 측정). x, y = 영역 중심, r = 이미지가 없을 때 대체 그림의 물건 크기. scene/edit은 GPT 프롬프트 생성용.",
+  "practice": {
+    "id": "p0",
+    "title": "베프핑의 방",
+    "scene": "A warm, detailed cartoon bedroom of BEFPING, a cute chubby brown otter mascot in a grey hoodie hugging a yellow star pillow on a plaid bed in the center. A round wooden wall clock on the upper-left wall. A desk on the right with a desk lamp that has a YELLOW lampshade. A round cream rug on the wooden floor in the lower middle. Bookshelf with plants on the left, window with curtains at the top right.",
+    "diffs": [
+      {
+        "x": 0.3027,
+        "y": 0.166,
+        "r": 0.12,
+        "kind": "missing",
+        "label": "벽시계가 사라졌어요",
+        "edit": "Remove the round wall clock on the upper-left wall completely (show plain wall there).",
+        "box": [
+          0.2214,
+          0.0391,
+          0.3841,
+          0.293
+        ]
+      },
+      {
+        "x": 0.874,
+        "y": 0.2856,
+        "r": 0.081,
+        "kind": "color",
+        "label": "스탠드 갓이 노랑 → 파랑",
+        "edit": "Change the desk lamp's lampshade on the right from yellow to bright blue.",
+        "box": [
+          0.8203,
+          0.2197,
+          0.9277,
+          0.3516
+        ]
+      },
+      {
+        "x": 0.6152,
+        "y": 0.8813,
+        "r": 0.093,
+        "kind": "added",
+        "label": "러그 위에 공이 생겼어요",
+        "edit": "Add one small red-and-white ball lying on the round rug in the lower middle.",
+        "box": [
+          0.5534,
+          0.8057,
+          0.6771,
+          0.957
+        ]
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "id": "r01",
+      "title": "사무실 책상",
+      "scene": "Front view of a tidy, colorful office desk. In the center a computer monitor with a YELLOW sticky note stuck to its upper-right corner. A keyboard and mouse in front. A coffee mug with a heart pattern on the lower right of the desk. A small potted green plant (leaves only, no flowers) on the upper right. A pen holder with pencils on the left, a desk calendar (no readable text) on the far left.",
+      "diffs": [
+        {
+          "x": 0.5553,
+          "y": 0.2305,
+          "r": 0.051,
+          "kind": "color",
+          "label": "포스트잇이 노랑 → 분홍",
+          "edit": "Change the sticky note on the monitor from yellow to pink.",
+          "box": [
+            0.5247,
+            0.1797,
+            0.5859,
+            0.2812
+          ]
+        },
+        {
+          "x": 0.7923,
+          "y": 0.7407,
+          "r": 0.071,
+          "kind": "missing",
+          "label": "커피 머그가 사라졌어요",
+          "edit": "Remove the coffee mug on the lower right of the desk (show plain desk surface).",
+          "box": [
+            0.7448,
+            0.6807,
+            0.8398,
+            0.8008
+          ]
+        },
+        {
+          "x": 0.8496,
+          "y": 0.3193,
+          "r": 0.053,
+          "kind": "added",
+          "label": "화분에 빨간 꽃이 피었어요",
+          "edit": "Add one small red flower blooming on the potted plant at the upper right.",
+          "box": [
+            0.8151,
+            0.2666,
+            0.8841,
+            0.3721
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r02",
+      "title": "카페 카운터",
+      "scene": "A warm cartoon cafe counter. Three round pendant lamps hang from the ceiling across the top. In the middle, BEFPING the brown otter mascot works as a barista wearing a GREEN apron over a grey hoodie. A glass pastry display on the right shows a plate with a CROISSANT in the center shelf. A coffee machine on the left, cups stacked on a shelf behind. No readable text anywhere.",
+      "diffs": [
+        {
+          "x": 0.1497,
+          "y": 0.0869,
+          "r": 0.087,
+          "kind": "missing",
+          "label": "천장 조명 하나가 사라졌어요",
+          "edit": "Remove the left-most of the three pendant lamps hanging from the ceiling (only two lamps remain).",
+          "box": [
+            0.0938,
+            0.0,
+            0.2057,
+            0.1738
+          ]
+        },
+        {
+          "x": 0.804,
+          "y": 0.5171,
+          "r": 0.086,
+          "kind": "shape",
+          "label": "크루아상 → 도넛",
+          "edit": "Replace the croissant on the plate in the pastry display with a pink-frosted donut.",
+          "box": [
+            0.7467,
+            0.4658,
+            0.8613,
+            0.5684
+          ]
+        },
+        {
+          "x": 0.4896,
+          "y": 0.5674,
+          "r": 0.091,
+          "kind": "color",
+          "label": "앞치마가 초록 → 빨강",
+          "edit": "Change the otter barista's apron from green to red.",
+          "box": [
+            0.429,
+            0.5293,
+            0.5501,
+            0.6055
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r03",
+      "title": "공원 피크닉",
+      "scene": "A sunny park picnic scene. A RED diamond-shaped kite flies in the blue sky at the upper left. A checkered picnic blanket on the grass with a wicker picnic basket whose lid is OPEN in the lower middle-right. A big tree on the right with a small blue bird sitting on a branch. Fluffy clouds, distant hills, a few flowers in the grass.",
+      "diffs": [
+        {
+          "x": 0.2305,
+          "y": 0.1807,
+          "r": 0.103,
+          "kind": "color",
+          "label": "연이 빨강 → 보라",
+          "edit": "Change the kite in the sky from red to purple.",
+          "box": [
+            0.179,
+            0.0781,
+            0.2819,
+            0.2832
+          ]
+        },
+        {
+          "x": 0.5384,
+          "y": 0.6895,
+          "r": 0.12,
+          "kind": "shape",
+          "label": "바구니 뚜껑이 닫혔어요",
+          "edit": "Make the picnic basket's lid CLOSED instead of open.",
+          "box": [
+            0.4414,
+            0.6289,
+            0.6354,
+            0.75
+          ]
+        },
+        {
+          "x": 0.916,
+          "y": 0.333,
+          "r": 0.063,
+          "kind": "missing",
+          "label": "나뭇가지의 새가 사라졌어요",
+          "edit": "Remove the small blue bird from the tree branch on the right.",
+          "box": [
+            0.8737,
+            0.2871,
+            0.9583,
+            0.3789
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r04",
+      "title": "주방",
+      "scene": "A bright cartoon kitchen. A stove on the left with a cooking pot that has a LID with a round knob. A fruit bowl on the counter in the lower middle-right holding three RED apples. A window at the upper right with YELLOW curtains. A white refrigerator on the far right with a plain door (no magnets). Hanging utensils on the wall, tiles on the backsplash.",
+      "diffs": [
+        {
+          "x": 0.1901,
+          "y": 0.4453,
+          "r": 0.1,
+          "kind": "missing",
+          "label": "냄비 뚜껑이 사라졌어요",
+          "edit": "Remove the lid from the cooking pot on the stove (the pot is open).",
+          "box": [
+            0.1237,
+            0.4082,
+            0.2565,
+            0.4824
+          ]
+        },
+        {
+          "x": 0.6455,
+          "y": 0.5029,
+          "r": 0.064,
+          "kind": "shape",
+          "label": "사과 하나 → 바나나",
+          "edit": "Replace ONE of the three red apples in the fruit bowl with a yellow banana.",
+          "box": [
+            0.6029,
+            0.459,
+            0.6882,
+            0.5469
+          ]
+        },
+        {
+          "x": 0.7142,
+          "y": 0.2061,
+          "r": 0.12,
+          "kind": "color",
+          "label": "커튼이 노랑 → 초록",
+          "edit": "Change the window curtains from yellow to green.",
+          "box": [
+            0.6055,
+            0.0645,
+            0.8229,
+            0.3477
+          ]
+        },
+        {
+          "x": 0.9206,
+          "y": 0.5815,
+          "r": 0.05,
+          "kind": "added",
+          "label": "냉장고에 자석이 붙었어요",
+          "edit": "Add one small star-shaped orange magnet on the refrigerator door.",
+          "box": [
+            0.8893,
+            0.5371,
+            0.9518,
+            0.626
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r05",
+      "title": "해변",
+      "scene": "A sunny cartoon beach. A small white sailboat on the horizon at the upper right. A beach umbrella with RED-and-white stripes on the left. A sandcastle in the middle with a small triangular FLAG on top. Smooth sand in the foreground (lower right is empty sand). Gentle waves, a beach towel, a bucket and spade.",
+      "diffs": [
+        {
+          "x": 0.7617,
+          "y": 0.2598,
+          "r": 0.1,
+          "kind": "missing",
+          "label": "돛단배가 사라졌어요",
+          "edit": "Remove the white sailboat on the horizon (show plain sea).",
+          "box": [
+            0.6953,
+            0.1895,
+            0.8281,
+            0.3301
+          ]
+        },
+        {
+          "x": 0.2409,
+          "y": 0.335,
+          "r": 0.12,
+          "kind": "color",
+          "label": "파라솔 줄무늬가 빨강 → 파랑",
+          "edit": "Change the beach umbrella stripes from red-and-white to blue-and-white.",
+          "box": [
+            0.0495,
+            0.2188,
+            0.4323,
+            0.4512
+          ]
+        },
+        {
+          "x": 0.8522,
+          "y": 0.8877,
+          "r": 0.104,
+          "kind": "added",
+          "label": "모래 위에 게가 생겼어요",
+          "edit": "Add one small red crab on the sand in the lower right.",
+          "box": [
+            0.7826,
+            0.832,
+            0.9219,
+            0.9434
+          ]
+        },
+        {
+          "x": 0.554,
+          "y": 0.5488,
+          "r": 0.067,
+          "kind": "shape",
+          "label": "모래성 깃발 → 별",
+          "edit": "Replace the triangular flag on top of the sandcastle with a yellow star.",
+          "box": [
+            0.5091,
+            0.4922,
+            0.599,
+            0.6055
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r06",
+      "title": "도서관",
+      "scene": "A cozy cartoon library. Tall bookshelves along the back. A framed painting of a crescent MOON on the wall at the top center. A reading table on the left with a desk GLOBE. A stack of books on the table in the middle-right, the top book is RED. A comfy empty armchair on the right with a floor lamp beside it. No readable text on book spines.",
+      "diffs": [
+        {
+          "x": 0.2161,
+          "y": 0.5635,
+          "r": 0.106,
+          "kind": "missing",
+          "label": "지구본이 사라졌어요",
+          "edit": "Remove the desk globe from the reading table on the left.",
+          "box": [
+            0.1602,
+            0.457,
+            0.2721,
+            0.6699
+          ]
+        },
+        {
+          "x": 0.5065,
+          "y": 0.5859,
+          "r": 0.102,
+          "kind": "color",
+          "label": "맨 위 책이 빨강 → 초록",
+          "edit": "Change the top book of the book stack from red to green.",
+          "box": [
+            0.4388,
+            0.5742,
+            0.5742,
+            0.5977
+          ]
+        },
+        {
+          "x": 0.4948,
+          "y": 0.1953,
+          "r": 0.098,
+          "kind": "shape",
+          "label": "그림 속 달 → 해",
+          "edit": "Change the painting on the wall from a crescent moon to a bright sun.",
+          "box": [
+            0.4297,
+            0.0977,
+            0.5599,
+            0.293
+          ]
+        },
+        {
+          "x": 0.8252,
+          "y": 0.7266,
+          "r": 0.089,
+          "kind": "added",
+          "label": "의자에 고양이가 생겼어요",
+          "edit": "Add a small sleeping orange cat curled up on the armchair on the right.",
+          "box": [
+            0.7656,
+            0.6562,
+            0.8848,
+            0.7969
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r07",
+      "title": "캠핑장의 밤",
+      "scene": "A cartoon campsite at night under a starry sky. A big FULL moon at the upper right. An ORANGE tent in the middle-left. A glowing lantern hanging from a tree branch on the far left. A campfire in the lower middle with logs around it (nobody holding anything). Pine trees, fireflies, a small river in the background.",
+      "diffs": [
+        {
+          "x": 0.8333,
+          "y": 0.1641,
+          "r": 0.098,
+          "kind": "missing",
+          "label": "보름달이 사라졌어요",
+          "edit": "Remove the full moon completely from the night sky (only stars remain).",
+          "box": [
+            0.7682,
+            0.0664,
+            0.8984,
+            0.2617
+          ]
+        },
+        {
+          "x": 0.4648,
+          "y": 0.5933,
+          "r": 0.12,
+          "kind": "color",
+          "label": "텐트가 주황 → 초록",
+          "edit": "Change the tent color from orange to green.",
+          "box": [
+            0.2389,
+            0.4365,
+            0.6908,
+            0.75
+          ]
+        },
+        {
+          "x": 0.1133,
+          "y": 0.3599,
+          "r": 0.074,
+          "kind": "missing",
+          "label": "나무의 랜턴이 사라졌어요",
+          "edit": "Remove the lantern hanging from the tree branch on the far left.",
+          "box": [
+            0.0898,
+            0.2861,
+            0.1367,
+            0.4336
+          ]
+        },
+        {
+          "x": 0.7005,
+          "y": 0.7383,
+          "r": 0.084,
+          "kind": "added",
+          "label": "모닥불에 마시멜로가 생겼어요",
+          "edit": "Add a stick with a toasted marshmallow leaning over the campfire.",
+          "box": [
+            0.6445,
+            0.6562,
+            0.7565,
+            0.8203
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r08",
+      "title": "회의실",
+      "scene": "A modern cartoon meeting room. A whiteboard on the back wall at the top center showing a simple bar chart with four bars (no text or numbers). A row of three ceiling lights at the very top, all ON. A long meeting table with a SILVER laptop on the left side and a clear water bottle on the right side. An empty corner on the far right by the window. Chairs around the table.",
+      "diffs": [
+        {
+          "x": 0.5241,
+          "y": 0.2861,
+          "r": 0.056,
+          "kind": "shape",
+          "label": "막대그래프 막대 하나가 길어졌어요",
+          "edit": "Make the third bar of the bar chart on the whiteboard clearly taller.",
+          "box": [
+            0.5052,
+            0.2305,
+            0.543,
+            0.3418
+          ]
+        },
+        {
+          "x": 0.306,
+          "y": 0.7012,
+          "r": 0.12,
+          "kind": "color",
+          "label": "노트북이 은색 → 검정",
+          "edit": "Change the laptop on the left of the table from silver to black.",
+          "box": [
+            0.1797,
+            0.623,
+            0.4323,
+            0.7793
+          ]
+        },
+        {
+          "x": 0.7201,
+          "y": 0.6904,
+          "r": 0.083,
+          "kind": "missing",
+          "label": "물병이 사라졌어요",
+          "edit": "Remove the water bottle on the right side of the table.",
+          "box": [
+            0.6979,
+            0.6074,
+            0.7422,
+            0.7734
+          ]
+        },
+        {
+          "x": 0.9303,
+          "y": 0.521,
+          "r": 0.12,
+          "kind": "added",
+          "label": "구석에 화분이 생겼어요",
+          "edit": "Add a tall potted plant in the empty corner on the far right.",
+          "box": [
+            0.8607,
+            0.3477,
+            1.0,
+            0.6943
+          ]
+        },
+        {
+          "x": 0.5,
+          "y": 0.0762,
+          "r": 0.113,
+          "kind": "color",
+          "label": "천장 조명 하나가 꺼졌어요",
+          "edit": "Turn OFF the middle ceiling light (make it dark grey, not glowing).",
+          "box": [
+            0.4245,
+            0.0469,
+            0.5755,
+            0.1055
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r09",
+      "title": "생일 파티",
+      "scene": "A cheerful cartoon birthday party. A bunch of FIVE colorful balloons at the upper left. A string of triangular bunting flags across the top. In the center a birthday cake with THREE lit candles on a table. BEFPING the brown otter mascot on the right wearing a BLUE cone party hat. A wrapped gift box with a YELLOW ribbon on the lower right. Confetti, streamers.",
+      "diffs": [
+        {
+          "x": 0.1126,
+          "y": 0.4004,
+          "r": 0.12,
+          "kind": "missing",
+          "label": "풍선 하나가 사라졌어요",
+          "edit": "Remove one balloon from the bunch at the upper left (four balloons remain).",
+          "box": [
+            0.0547,
+            0.2246,
+            0.1706,
+            0.5762
+          ]
+        },
+        {
+          "x": 0.5612,
+          "y": 0.5,
+          "r": 0.059,
+          "kind": "added",
+          "label": "초가 3개 → 4개",
+          "edit": "Add one more lit candle on the cake (four candles in total).",
+          "box": [
+            0.5521,
+            0.4414,
+            0.5703,
+            0.5586
+          ]
+        },
+        {
+          "x": 0.7747,
+          "y": 0.2974,
+          "r": 0.076,
+          "kind": "color",
+          "label": "고깔모자가 파랑 → 빨강",
+          "edit": "Change the otter's party hat from blue to red.",
+          "box": [
+            0.724,
+            0.2344,
+            0.8255,
+            0.3604
+          ]
+        },
+        {
+          "x": 0.8672,
+          "y": 0.7837,
+          "r": 0.12,
+          "kind": "color",
+          "label": "선물 리본이 노랑 → 보라",
+          "edit": "Change the gift box ribbon from yellow to purple.",
+          "box": [
+            0.8145,
+            0.6553,
+            0.9199,
+            0.9121
+          ]
+        },
+        {
+          "x": 0.4453,
+          "y": 0.1279,
+          "r": 0.052,
+          "kind": "shape",
+          "label": "가랜드 깃발 하나가 동그라미로",
+          "edit": "Change ONE triangular bunting flag near the middle into a round circle shape.",
+          "box": [
+            0.4128,
+            0.0762,
+            0.4779,
+            0.1797
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "title": "야시장 거리",
+      "scene": "A lively cartoon night market street. A string of paper lanterns across the top, all RED. A food stall on the left with skewers grilling on a counter. Rooftops on the upper right (empty roof). In the middle, BEFPING the brown otter mascot holding a PINK cotton candy. A stall awning on the right with vertical STRIPES. Warm lights, crowds as simple silhouettes, no readable text or signs.",
+      "diffs": [
+        {
+          "x": 0.2539,
+          "y": 0.2222,
+          "r": 0.057,
+          "kind": "color",
+          "label": "등불 하나가 빨강 → 초록",
+          "edit": "Change ONE of the red paper lanterns (left of center) to green.",
+          "box": [
+            0.2214,
+            0.165,
+            0.2865,
+            0.2793
+          ]
+        },
+        {
+          "x": 0.1738,
+          "y": 0.5596,
+          "r": 0.12,
+          "kind": "missing",
+          "label": "꼬치가 사라졌어요",
+          "edit": "Remove the grilling skewers from the food stall counter on the left.",
+          "box": [
+            0.069,
+            0.5137,
+            0.2786,
+            0.6055
+          ]
+        },
+        {
+          "x": 0.8529,
+          "y": 0.1069,
+          "r": 0.068,
+          "kind": "added",
+          "label": "지붕 위에 고양이가 생겼어요",
+          "edit": "Add a small black cat sitting on the rooftop at the upper right.",
+          "box": [
+            0.8073,
+            0.0557,
+            0.8984,
+            0.1582
+          ]
+        },
+        {
+          "x": 0.6273,
+          "y": 0.4805,
+          "r": 0.071,
+          "kind": "color",
+          "label": "솜사탕이 분홍 → 하늘색",
+          "edit": "Change the otter's cotton candy from pink to light blue.",
+          "box": [
+            0.5801,
+            0.4111,
+            0.6745,
+            0.5498
+          ]
+        },
+        {
+          "x": 0.8424,
+          "y": 0.3936,
+          "r": 0.12,
+          "kind": "shape",
+          "label": "차양 줄무늬 → 물방울무늬",
+          "edit": "Change the stall awning pattern on the right from stripes to polka dots.",
+          "box": [
+            0.707,
+            0.334,
+            0.9779,
+            0.4531
+          ]
+        }
+      ]
+    }
+  ]
+}

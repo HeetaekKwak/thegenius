@@ -1,0 +1,10 @@
+node_modules
+dist
+*.log
+.DS_Store
+packages/server/data
+# 로컬 도구 (게임 실행에 불필요)
+.agents/
+.claude/
+skills-lock.json
+*.zip

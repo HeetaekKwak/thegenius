@@ -1,0 +1,24 @@
+{
+  "name": "mindlock",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/server",
+    "packages/client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c magenta,cyan \"npm run dev -w @mindlock/server\" \"npm run dev -w @mindlock/client\"",
+    "build": "npm run build -w @mindlock/client",
+    "start": "npm run start -w @mindlock/server",
+    "test": "npm test -w @mindlock/core",
+    "typecheck": "npm run typecheck --workspaces",
+    "assets:check": "node packages/client/scripts/check-assets.mjs",
+    "smoke": "npm run smoke -w @mindlock/server",
+    "rehearsal": "npm run rehearsal -w @mindlock/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "typescript": "^5.6.0"
+  }
+}

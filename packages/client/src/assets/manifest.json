@@ -1,0 +1,382 @@
+{
+  "brand.logo": {
+    "file": "brand/logo.webp",
+    "size": "1536x1024",
+    "transparent": true
+  },
+  "brand.bgLobby": {
+    "file": "brand/bg-lobby.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "brand.bgMatch": {
+    "file": "brand/bg-match.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "ui.crown": {
+    "file": "ui/crown.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.chip": {
+    "file": "ui/chip.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.point": {
+    "file": "ui/point.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.trophy": {
+    "file": "ui/trophy.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.medal-1": {
+    "file": "ui/medal-1.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.medal-2": {
+    "file": "ui/medal-2.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.medal-3": {
+    "file": "ui/medal-3.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.bot": {
+    "file": "ui/bot.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-1": {
+    "file": "teams/emblem-1.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-2": {
+    "file": "teams/emblem-2.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-3": {
+    "file": "teams/emblem-3.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-4": {
+    "file": "teams/emblem-4.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-5": {
+    "file": "teams/emblem-5.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "team.emblem-6": {
+    "file": "teams/emblem-6.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "cover.shadow-bid": {
+    "file": "games/shadow-bid/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "cover.debt-auction": {
+    "file": "games/debt-auction/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "cover.triad-hunt": {
+    "file": "games/triad-hunt/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "cover.trust-fund": {
+    "file": "games/trust-fund/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "cover.blind-card": {
+    "file": "games/blind-card/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "debt-auction.card-front": {
+    "file": "games/debt-auction/card-front.webp",
+    "size": "1024x1536",
+    "transparent": true
+  },
+  "debt-auction.card-back": {
+    "file": "games/debt-auction/card-back.webp",
+    "size": "1024x1536",
+    "transparent": true
+  },
+  "triad-hunt.bg-0": {
+    "file": "games/triad-hunt/card-bg-0.webp",
+    "size": "1024x1536",
+    "transparent": false
+  },
+  "triad-hunt.bg-1": {
+    "file": "games/triad-hunt/card-bg-1.webp",
+    "size": "1024x1536",
+    "transparent": false
+  },
+  "triad-hunt.bg-2": {
+    "file": "games/triad-hunt/card-bg-2.webp",
+    "size": "1024x1536",
+    "transparent": false
+  },
+  "triad-hunt.shape-0-0": {
+    "file": "games/triad-hunt/shape-0-0.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-0-1": {
+    "file": "games/triad-hunt/shape-0-1.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-0-2": {
+    "file": "games/triad-hunt/shape-0-2.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-1-0": {
+    "file": "games/triad-hunt/shape-1-0.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-1-1": {
+    "file": "games/triad-hunt/shape-1-1.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-1-2": {
+    "file": "games/triad-hunt/shape-1-2.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-2-0": {
+    "file": "games/triad-hunt/shape-2-0.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-2-1": {
+    "file": "games/triad-hunt/shape-2-1.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "triad-hunt.shape-2-2": {
+    "file": "games/triad-hunt/shape-2-2.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "trust-fund.vault": {
+    "file": "games/trust-fund/vault.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "blind-card.card-front": {
+    "file": "games/blind-card/card-front.webp",
+    "size": "1024x1536",
+    "transparent": true
+  },
+  "blind-card.card-back": {
+    "file": "games/blind-card/card-back.webp",
+    "size": "1024x1536",
+    "transparent": true
+  },
+  "mascot.idle": {
+    "file": "mascot/idle.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.guide": {
+    "file": "mascot/guide.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.think": {
+    "file": "mascot/think.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.turn": {
+    "file": "mascot/turn.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.cheer": {
+    "file": "mascot/cheer.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.sad": {
+    "file": "mascot/sad.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.surprise": {
+    "file": "mascot/surprise.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.ready": {
+    "file": "mascot/ready.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.celebrate": {
+    "file": "mascot/celebrate.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "mascot.wait": {
+    "file": "mascot/wait.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "fx.rays": {
+    "file": "fx/rays.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "ui.podium": {
+    "file": "ui/podium.webp",
+    "size": "1536x1024",
+    "transparent": true
+  },
+  "table.felt": {
+    "file": "table/felt.webp",
+    "size": "1536x1024",
+    "transparent": true
+  },
+  "table.chip-pile": {
+    "file": "table/chip-pile.webp",
+    "size": "1024x1024",
+    "transparent": true
+  },
+  "cover.spot-diff": {
+    "file": "games/spot-diff/cover.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.p0-a": {
+    "file": "games/spot-diff/p0-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.p0-b": {
+    "file": "games/spot-diff/p0-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r01-a": {
+    "file": "games/spot-diff/r01-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r01-b": {
+    "file": "games/spot-diff/r01-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r02-a": {
+    "file": "games/spot-diff/r02-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r02-b": {
+    "file": "games/spot-diff/r02-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r03-a": {
+    "file": "games/spot-diff/r03-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r03-b": {
+    "file": "games/spot-diff/r03-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r04-a": {
+    "file": "games/spot-diff/r04-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r04-b": {
+    "file": "games/spot-diff/r04-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r05-a": {
+    "file": "games/spot-diff/r05-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r05-b": {
+    "file": "games/spot-diff/r05-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r06-a": {
+    "file": "games/spot-diff/r06-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r06-b": {
+    "file": "games/spot-diff/r06-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r07-a": {
+    "file": "games/spot-diff/r07-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r07-b": {
+    "file": "games/spot-diff/r07-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r08-a": {
+    "file": "games/spot-diff/r08-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r08-b": {
+    "file": "games/spot-diff/r08-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r09-a": {
+    "file": "games/spot-diff/r09-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r09-b": {
+    "file": "games/spot-diff/r09-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r10-a": {
+    "file": "games/spot-diff/r10-a.webp",
+    "size": "1536x1024",
+    "transparent": false
+  },
+  "spot-diff.r10-b": {
+    "file": "games/spot-diff/r10-b.webp",
+    "size": "1536x1024",
+    "transparent": false
+  }
+}
